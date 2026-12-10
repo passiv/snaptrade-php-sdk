@@ -63,7 +63,7 @@ backoff with jitter rather than from the headers.
 See https://docs.snaptrade.com/docs/ratelimiting.
 
 
-[![Packagist](https://img.shields.io/badge/Packagist-v3.0.79-blue)](https://packagist.org/packages/konfig/snaptrade-php-sdk)
+[![Packagist](https://img.shields.io/badge/Packagist-v3.0.80-blue)](https://packagist.org/packages/konfig/snaptrade-php-sdk)
 [![More Info](https://img.shields.io/badge/More%20Info-Click%20Here-orange)](https://snaptrade.com/)
 
 </div>
@@ -166,7 +166,7 @@ To install the bindings via [Composer](https://getcomposer.org/), add the follow
     }
   ],
   "require": {
-    "konfig/snaptrade-php-sdk": "3.0.79"
+    "konfig/snaptrade-php-sdk": "3.0.80"
   }
 }
 ```
@@ -2247,7 +2247,9 @@ Comma separated value of brokerage slugs
 
 ### `snaptrade.referenceData.listAllBrokerageInstruments`<a id="snaptradereferencedatalistallbrokerageinstruments"></a>
 
-Returns a list of all brokerage instruments available for a given brokerage. Not all brokerages support this. The ones that don't will return an empty list.
+Returns the instruments available for a given brokerage. Brokerages without a catalog return an empty list.
+Derivative listings can have a native contract ticker and a null `universal_symbol_id`. Use the exact native ticker when placing a futures order.
+
 
 
 #### 🛠️ Usage<a id="🛠️-usage"></a>

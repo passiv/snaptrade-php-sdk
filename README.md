@@ -63,7 +63,7 @@ backoff with jitter rather than from the headers.
 See https://docs.snaptrade.com/docs/ratelimiting.
 
 
-[![Packagist](https://img.shields.io/badge/Packagist-v3.1.2-blue)](https://packagist.org/packages/konfig/snaptrade-php-sdk)
+[![Packagist](https://img.shields.io/badge/Packagist-v3.1.3-blue)](https://packagist.org/packages/konfig/snaptrade-php-sdk)
 [![More Info](https://img.shields.io/badge/More%20Info-Click%20Here-orange)](https://snaptrade.com/)
 
 </div>
@@ -167,7 +167,7 @@ To install the bindings via [Composer](https://getcomposer.org/), add the follow
     }
   ],
   "require": {
-    "konfig/snaptrade-php-sdk": "3.1.2"
+    "konfig/snaptrade-php-sdk": "3.1.3"
   }
 }
 ```
@@ -806,7 +806,7 @@ $result = $snaptrade->accountInformation->getUserAccountOrderDetail(
 
 ##### brokerage_order_id: `string`<a id="brokerage_order_id-string"></a>
 
-Order ID returned by brokerage. This is the unique identifier for the order in the brokerage system.
+The brokerage order ID or Robinhood approval ID. Both remain valid for lookup after approval.
 
 ##### account_id: `string`<a id="account_id-string"></a>
 
@@ -2457,7 +2457,7 @@ $result = $snaptrade->trading->cancelOrder(
 
 ##### brokerage_order_id: `string`<a id="brokerage_order_id-string"></a>
 
-Order ID returned by brokerage. This is the unique identifier for the order in the brokerage system.
+The brokerage order ID or Robinhood approval ID. Both remain valid for lookup after approval.
 
 ##### user_id: `string`<a id="user_id-string"></a>
 
@@ -3365,7 +3365,7 @@ $result = $snaptrade->trading->replaceOrder(
 
 ##### brokerage_order_id: `string`<a id="brokerage_order_id-string"></a>
 
-Order ID returned by brokerage. This is the unique identifier for the order in the brokerage system.
+The brokerage order ID or Robinhood approval ID. Both remain valid for lookup after approval.
 
 ##### action:<a id="action"></a>
 
